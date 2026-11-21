@@ -1,6 +1,6 @@
 {
   "output": "/Users/lee/Documents/codex/test-astra/public/cockpits/a380.glb",
-  "bytes": 19983704,
+  "bytes": 19984228,
   "triangles": 230416,
   "nodes": 80,
   "meshes": 64,
@@ -1685,5 +1685,12 @@
       "gain": -0.04363323129985824
     }
   ],
-  "controlInputConvention": "pitch +1 pulls nose-up; roll +1 commands right bank; XML elevator gains are inverted for the game input convention."
+  "controlInputConvention": "pitch +1 pulls nose-up; roll +1 commands right bank; XML elevator gains are inverted for the game input convention.",
+  "materialRepairs": {
+    "texturedEmission": {
+      "materials": 17,
+      "operation": "Reuse source baseColorTexture as emissiveTexture; geometry, UV and embedded binary data unchanged",
+      "previousSha256": "8d15c9a98e824c6268b224dacb1776475dcf23ba86aeafb65146ed5cb119a4c2"
+    }
+  }
 }
