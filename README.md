@@ -2,11 +2,15 @@
 
 Play: https://waterlly.github.io/
 
-Static release: 2026-11-21. Publish the root of main through GitHub Pages; .nojekyll preserves _next assets.
+Static release: 2026-11-27. Publish the root of main through GitHub Pages; .nojekyll preserves _next assets.
 
 ## Current features
 
 21 aircraft have experimental running system controls, cold-and-dark presets, electrical/fuel/APU/hydraulic/climate/AP interactions where applicable, native mapped switches and knobs, and replay schema 3. These are experimental source-informed adaptations, not complete real-aircraft systems validation or training software. Unknown native controls are not fabricated. Airbus emissive texture correction restores overhead legends and A350 system displays.
+
+## Mode and controls update
+
+Gate starts are cold and dark; runway, airborne and approach presets initialize matching systems and targets. AP remains pilot-engaged. HDG, ALT and VS have independent target behavior. The Systems panel groups actual model controls, validates inputs and displays selected and active AP state. All native 3D cockpit buttons are not yet modeled. Normal landing damping and flyable turn guidance fixes are included.
 
 ## Static hosting
 
@@ -14,6 +18,6 @@ This Pages build offers guest single-player only. Login, registration and same-o
 
 ## Source and notices
 
-[Application and build source snapshot](source/skybound-2026-11-21.zip). Public assets are distributed in this repository. Retain all original component, aircraft, cockpit, livery, audio and library licenses and attribution manifests.
+[Application and build source snapshot](source/skybound-2026-11-27.zip). Public assets are distributed in this repository. Retain all original component, aircraft, cockpit, livery, audio and library licenses and attribution manifests.
 
 [FAR license](licenses/far-LICENSE.txt) · [FluidLab license and Required Notice](licenses/fluidlab-LICENSE.txt). Third-party components retain their terms; this README does not grant new rights or relicense them. Backend dependencies have outstanding advisories; this static release does not deploy a Node/Worker backend.

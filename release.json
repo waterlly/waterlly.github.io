@@ -1,16 +1,19 @@
 {
-  "release": "2026-11-21",
+  "release": "2026-11-27",
   "site": "https://waterlly.github.io/",
   "profile": "github-pages",
   "systems": "21 experimental aircraft models; not full real-aircraft validation",
   "features": [
-    "live aircraft systems",
-    "native cockpit controls",
-    "Airbus texture correction",
-    "replay schema 3"
+    "HDG ALT VS autopilot modes",
+    "start-mode system presets",
+    "interactive grouped systems panel",
+    "validated numeric controls",
+    "paused feedback synchronization",
+    "backward-compatible replay",
+    "flyable route turns and landing damping"
   ],
   "accountsEnabled": false,
   "multiplayerEnabled": false,
-  "sourceArchive": "source/skybound-2026-11-21.zip",
-  "sourceSha256": "ac34f2e8460c8cb6c87635dd5abfebbe5d944f17dacee962ee389e601314f76e"
+  "sourceArchive": "source/skybound-2026-11-27.zip",
+  "sourceSha256": "e3e4be4420964f477187f14c2a97e5bfbe5dc7a648eadc5753fa6ac14767992d"
 }
