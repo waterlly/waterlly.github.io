@@ -1,9 +1,11 @@
 {
-  "release": "2026-11-27",
+  "release": "2026-11-30",
   "site": "https://waterlly.github.io/",
   "profile": "github-pages",
   "systems": "21 experimental aircraft models; not full real-aircraft validation",
   "features": [
+    "NAV route tracking and altitude hold",
+    "persistent AP status and paused resume",
     "HDG ALT VS autopilot modes",
     "start-mode system presets",
     "interactive grouped systems panel",
@@ -14,6 +16,6 @@
   ],
   "accountsEnabled": false,
   "multiplayerEnabled": false,
-  "sourceArchive": "source/skybound-2026-11-27.zip",
-  "sourceSha256": "e3e4be4420964f477187f14c2a97e5bfbe5dc7a648eadc5753fa6ac14767992d"
+  "sourceArchive": "source/skybound-2026-11-30.zip",
+  "sourceSha256": "7b3abe2d4b64570610cceaf1e1e9f79ed4efe544fdaaaf09d7f114f2e342949c"
 }
