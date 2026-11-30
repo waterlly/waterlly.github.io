@@ -12,12 +12,16 @@ Static release: 2026-11-30. Publish the root of main through GitHub Pages; .noje
 
 A valid route now presets NAV plus ALT; the route drives the physical roll servo. A persistent AP status distinguishes paused, tracking and disconnected states. Engagement and resume remain separate pilot actions. Automatic takeoff or landing is not provided. Gate starts are cold and dark; runway, airborne and approach presets initialize matching systems and targets. AP remains pilot-engaged. HDG, ALT and VS have independent target behavior. The Systems panel groups actual model controls, validates inputs and displays selected and active AP state. All native 3D cockpit buttons are not yet modeled. Normal landing damping and flyable turn guidance fixes are included.
 
+## Route capture and rolling wheels
+
+AP engagement selects NAV and holds the selected/current altitude; supported jets also select safe automatic thrust. An independent route cursor handles off-route capture, wind and route completion without chasing the endpoint. Low-speed protection reduces unsafe pitch demand. All 21 player aircraft have wheel rolling tied to travel, including reverse and pause; struts, fairings and doors remain in their existing rigs.
+
 ## Static hosting
 
 This Pages build offers guest single-player only. Login, registration and same-origin multiplayer are disabled; no passwords are sent to GitHub Pages. Accounts, multiplayer and chat need a separately deployed backend. Online scenery services still require internet.
 
 ## Source and notices
 
-[Application and build source snapshot](source/skybound-2026-11-30.zip). Public assets are distributed in this repository. Retain all original component, aircraft, cockpit, livery, audio and library licenses and attribution manifests.
+[Application and build source snapshot](source/skybound-2026-11-30-ap-wheels.zip). Public assets are distributed in this repository. Retain all original component, aircraft, cockpit, livery, audio and library licenses and attribution manifests.
 
 [FAR license](licenses/far-LICENSE.txt) · [FluidLab license and Required Notice](licenses/fluidlab-LICENSE.txt). Third-party components retain their terms; this README does not grant new rights or relicense them. Backend dependencies have outstanding advisories; this static release does not deploy a Node/Worker backend.

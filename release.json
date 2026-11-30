@@ -1,9 +1,13 @@
 {
   "release": "2026-11-30",
+  "revision": "ap-capture-wheels",
   "site": "https://waterlly.github.io/",
   "profile": "github-pages",
   "systems": "21 experimental aircraft models; not full real-aircraft validation",
   "features": [
+    "robust route capture and endpoint completion",
+    "automatic thrust and low-speed protection",
+    "rolling landing gear wheels on 21 player aircraft",
     "NAV route tracking and altitude hold",
     "persistent AP status and paused resume",
     "HDG ALT VS autopilot modes",
@@ -16,6 +20,6 @@
   ],
   "accountsEnabled": false,
   "multiplayerEnabled": false,
-  "sourceArchive": "source/skybound-2026-11-30.zip",
-  "sourceSha256": "7b3abe2d4b64570610cceaf1e1e9f79ed4efe544fdaaaf09d7f114f2e342949c"
+  "sourceArchive": "source/skybound-2026-11-30-ap-wheels.zip",
+  "sourceSha256": "88008b3d62cdf0d08fc596b583ae22a88b0dac5a15f97987156bb67c9840e7df"
 }
