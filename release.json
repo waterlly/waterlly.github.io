@@ -1,10 +1,12 @@
 {
   "release": "2026-11-30",
-  "revision": "ap-capture-wheels",
+  "revision": "departure-route-ap",
   "site": "https://waterlly.github.io/",
   "profile": "github-pages",
   "systems": "21 experimental aircraft models; not full real-aircraft validation",
   "features": [
+    "post-takeoff route handover and safe climbout",
+    "held input takeover guard",
     "robust route capture and endpoint completion",
     "automatic thrust and low-speed protection",
     "rolling landing gear wheels on 21 player aircraft",
@@ -20,6 +22,6 @@
   ],
   "accountsEnabled": false,
   "multiplayerEnabled": false,
-  "sourceArchive": "source/skybound-2026-11-30-ap-wheels.zip",
-  "sourceSha256": "88008b3d62cdf0d08fc596b583ae22a88b0dac5a15f97987156bb67c9840e7df"
+  "sourceArchive": "source/skybound-2026-11-30-departure.zip",
+  "sourceSha256": "92213bebeab6dcd0429d6834564b813a1a728d565b6dce62f3373b9894006177"
 }
