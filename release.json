@@ -1,10 +1,18 @@
 {
-  "release": "2026-11-30",
-  "revision": "departure-route-ap",
+  "release": "2026-12-11",
+  "revision": "all-pending-airports-autopilot-flaps-gear",
   "site": "https://waterlly.github.io/",
   "profile": "github-pages",
   "systems": "21 experimental aircraft models; not full real-aircraft validation",
   "features": [
+    "trim-balanced ALT/VS and net-pitch protection",
+    "unrestricted finite altitude selection",
+    "wind-aware flyable route turns and reverse-heading route acquisition",
+    "21 aircraft native flap animation including A321 MD11 and 737 MAX 8",
+    "per-leg gear sequencing, source doors, signed tyre support and landing contact corrections",
+    "global surveyed terminal and jet-bridge snapshots with partial coverage scenery",
+    "flight response and force diagnostics",
+    "ground-service towing, boarding and terrain-aware airport operations",
     "post-takeoff route handover and safe climbout",
     "held input takeover guard",
     "robust route capture and endpoint completion",
@@ -22,6 +30,57 @@
   ],
   "accountsEnabled": false,
   "multiplayerEnabled": false,
-  "sourceArchive": "source/skybound-2026-11-30-departure.zip",
-  "sourceSha256": "92213bebeab6dcd0429d6834564b813a1a728d565b6dce62f3373b9894006177"
+  "sourceArchive": "source/skybound-2026-12-11-all-pending.zip",
+  "sourceSha256": "eb99ae33d704fb8f330e0bb38dfa5e7e42582655e4e61b51855f4a68209e9ee5",
+  "airportFacilities": {
+    "scope": "global tagged OSM terminal geometry, terminal nodes and jet-bridge ways",
+    "completeExtracts": {
+      "jet-bridges": true,
+      "terminals": true,
+      "aerodromes": true
+    },
+    "catalogAirports": 48088,
+    "airportsWithFacilities": 6386,
+    "airportsWithoutBundledFacilities": 41702,
+    "totals": {
+      "terminals": 9637,
+      "terminalPoints": 464,
+      "jetBridges": 13744,
+      "gates": 599,
+      "stands": 1588
+    },
+    "uniqueUpstreamFacilities": 24394,
+    "upstreamCounts": {
+      "jet-bridges": 13962,
+      "terminals": 10432,
+      "aerodromes": 46367
+    },
+    "associatedUpstreamFacilities": 23810,
+    "unmatchedFacilities": 584,
+    "invalidOrSubsumedFeatures": 58,
+    "unretainedFeatureReasons": {
+      "subsumed-relation-member": 46,
+      "runtime-geometry-validation": 3,
+      "unsupported-relation-type:destination_sign": 1,
+      "unsupported-relation-type:building": 7,
+      "unsupported-relation-type:site": 1
+    },
+    "note": "OSM is incomplete. No tag/geometry does not prove an airport has no facility. Node terminals have positions only. Gates/stands never manufacture jet bridges."
+  },
+  "gearStatus": "All 21 aircraft checked; qualified fixes enabled. Some exterior assets retain documented visual adapters; unqualified MD11 replacement remains disabled.",
+  "validation": {
+    "build": "passed",
+    "typescript": "passed",
+    "flightLint": "passed",
+    "staticBrowserTests": 15,
+    "runtimeFullRun": {
+      "tests": 1977,
+      "initialPassed": 1970,
+      "initialFailed": 7,
+      "allSevenCorrectedAndTargetedRetestsPassed": true
+    },
+    "finalCoreRegression": 52,
+    "mainGearAttachmentAndRelatedRegression": 34,
+    "globalLintNote": "Existing unrelated app/math rules remain outside this flight release validation; no claim of a clean global audit or full real-aircraft certification."
+  }
 }

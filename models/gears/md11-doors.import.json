@@ -1,0 +1,40 @@
+{
+  "id": "md11",
+  "kind": "retained-source-gear-doors",
+  "source": "https://github.com/FGMEMBERS/MD-11",
+  "commit": "63ba452c1f001d283babeb9887446290a40609d8",
+  "sourceFile": "Models/MD-11.ac",
+  "sourceSha256": "7e36826be6947c96ec2b0b9f40f4b73a43d5f866b5a305071b7994694cbab5d4",
+  "license": "GPL-2.0-or-later",
+  "licensePath": "/models/gears/md11-COPYING.txt",
+  "selectedNodes": [
+    "central.back.left",
+    "central.back.right",
+    "central.front.left",
+    "central.front.right",
+    "left.main.door",
+    "lgdoor.left.front",
+    "lgdoor.left.front.2",
+    "lgdoor.right.front",
+    "lgdoor.right.front.2",
+    "main.left.door",
+    "main.right.door",
+    "right.main.door"
+  ],
+  "output": "public/models/gears/md11-doors.glb",
+  "bytes": 945556,
+  "triangles": 1096,
+  "nodes": 197,
+  "meshes": 12,
+  "images": 3,
+  "instruments": [],
+  "controls": [],
+  "omittedNodes": [],
+  "sourceMeshes": 12,
+  "drawGroups": 12,
+  "loaded": [
+    "/Users/lee/Documents/codex/test-astra/work/imports/cockpits/md11/Models/MD-11.ac"
+  ],
+  "missing": [],
+  "warnings": []
+}
