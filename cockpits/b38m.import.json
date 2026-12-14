@@ -1,5 +1,5 @@
 {
-  "output": "/Users/lee/Documents/codex/test-astra/public/cockpits/b38m.glb",
+  "output": "~/Documents/codex/test-astra/public/cockpits/b38m.glb",
   "bytes": 59491088,
   "triangles": 928640,
   "nodes": 94,
@@ -26,10 +26,10 @@
   "sourceMeshes": 1126,
   "drawGroups": 92,
   "loaded": [
-    "/Users/lee/Documents/codex/test-astra/work/imports/cockpits/b38m/Models/Cockpit/cockpit.xml",
-    "/Users/lee/Documents/codex/test-astra/work/imports/cockpits/b38m/Models/Cockpit/cockpit.ac",
-    "/Users/lee/Documents/codex/test-astra/work/imports/cockpits/b38m/Models/Cockpit/Overhead/OH-Panel.xml",
-    "/Users/lee/Documents/codex/test-astra/work/imports/cockpits/b38m/Models/Cockpit/Overhead/OH-Panel.ac"
+    "~/Documents/codex/test-astra/work/imports/cockpits/b38m/Models/Cockpit/cockpit.xml",
+    "~/Documents/codex/test-astra/work/imports/cockpits/b38m/Models/Cockpit/cockpit.ac",
+    "~/Documents/codex/test-astra/work/imports/cockpits/b38m/Models/Cockpit/Overhead/OH-Panel.xml",
+    "~/Documents/codex/test-astra/work/imports/cockpits/b38m/Models/Cockpit/Overhead/OH-Panel.ac"
   ],
   "missing": [],
   "warnings": [],

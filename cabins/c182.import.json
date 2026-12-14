@@ -1,5 +1,5 @@
 {
-  "output": "/Users/lee/Documents/codex/test-astra/public/cabins/c182.glb",
+  "output": "~/Documents/codex/test-astra/public/cabins/c182.glb",
   "bytes": 9650628,
   "triangles": 38672,
   "nodes": 11,
@@ -10,8 +10,8 @@
   "sourceMeshes": 116,
   "drawGroups": 10,
   "loaded": [
-    "/Users/lee/Documents/codex/test-astra/work/imports/cockpits/c182/.skybound-cabin-c182.xml",
-    "/Users/lee/Documents/codex/test-astra/work/imports/cockpits/c182/Models/interior-model.ac"
+    "~/Documents/codex/test-astra/work/imports/cockpits/c182/.skybound-cabin-c182.xml",
+    "~/Documents/codex/test-astra/work/imports/cockpits/c182/Models/interior-model.ac"
   ],
   "missing": [],
   "warnings": [],

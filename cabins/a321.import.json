@@ -1,5 +1,5 @@
 {
-  "output": "/Users/lee/Documents/codex/test-astra/public/cabins/a321.glb",
+  "output": "~/Documents/codex/test-astra/public/cabins/a321.glb",
   "bytes": 3606180,
   "triangles": 51221,
   "nodes": 9,
@@ -10,9 +10,9 @@
   "sourceMeshes": 16,
   "drawGroups": 8,
   "loaded": [
-    "/Users/lee/Documents/codex/test-astra/work/imports/cockpits/a321/.skybound-cabin-a321.xml",
-    "/Users/lee/Documents/codex/test-astra/work/imports/cockpits/a321/Models/Interior/a321-interior.xml",
-    "/Users/lee/Documents/codex/test-astra/work/imports/cockpits/a321/Models/Interior/a321-interior.ac"
+    "~/Documents/codex/test-astra/work/imports/cockpits/a321/.skybound-cabin-a321.xml",
+    "~/Documents/codex/test-astra/work/imports/cockpits/a321/Models/Interior/a321-interior.xml",
+    "~/Documents/codex/test-astra/work/imports/cockpits/a321/Models/Interior/a321-interior.ac"
   ],
   "missing": [],
   "warnings": [],

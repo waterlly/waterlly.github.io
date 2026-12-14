@@ -207,7 +207,7 @@
         }
       ],
       "modification": "Retained source landing-gear geometry only; original AC3D/XML transforms and UV/image bytes preserved. Runtime fitting maps each authentic wheel to the existing shared contact footprint.",
-      "output": "/Users/lee/Documents/codex/test-astra/public/models/gears/a319.glb",
+      "output": "~/Documents/codex/test-astra/public/models/gears/a319.glb",
       "bytes": 1601012,
       "triangles": 8159,
       "nodes": 53,
@@ -237,17 +237,17 @@
       "sourceMeshes": 29,
       "drawGroups": 29,
       "loaded": [
-        "/Users/lee/Documents/codex/test-astra/work/imports/airbus-native-gear-2026-10-22/a319-original-gears.xml",
-        "/Users/lee/Documents/codex/test-astra/work/imports/cockpits/a320/XMLs/LandingGears/a320.nlg.xml",
-        "/Users/lee/Documents/codex/test-astra/work/imports/cockpits/a320/Models/LandingGears/a320.nlg.ac",
-        "/Users/lee/Documents/codex/test-astra/work/imports/cockpits/a320/XMLs/LandingGears/a320.nlg.tires.xml",
-        "/Users/lee/Documents/codex/test-astra/work/imports/cockpits/a320/Models/LandingGears/a320.nlg.tires.ac",
-        "/Users/lee/Documents/codex/test-astra/work/imports/cockpits/a320/XMLs/LandingGears/a320.mlg.left.xml",
-        "/Users/lee/Documents/codex/test-astra/work/imports/cockpits/a320/Models/LandingGears/a320.mlg.left.ac",
-        "/Users/lee/Documents/codex/test-astra/work/imports/cockpits/a320/XMLs/LandingGears/a320.mlg.tires.xml",
-        "/Users/lee/Documents/codex/test-astra/work/imports/cockpits/a320/Models/LandingGears/a320.mlg.tires.ac",
-        "/Users/lee/Documents/codex/test-astra/work/imports/cockpits/a320/XMLs/LandingGears/a320.mlg.right.xml",
-        "/Users/lee/Documents/codex/test-astra/work/imports/cockpits/a320/Models/LandingGears/a320.mlg.right.ac"
+        "~/Documents/codex/test-astra/work/imports/airbus-native-gear-2026-10-22/a319-original-gears.xml",
+        "~/Documents/codex/test-astra/work/imports/cockpits/a320/XMLs/LandingGears/a320.nlg.xml",
+        "~/Documents/codex/test-astra/work/imports/cockpits/a320/Models/LandingGears/a320.nlg.ac",
+        "~/Documents/codex/test-astra/work/imports/cockpits/a320/XMLs/LandingGears/a320.nlg.tires.xml",
+        "~/Documents/codex/test-astra/work/imports/cockpits/a320/Models/LandingGears/a320.nlg.tires.ac",
+        "~/Documents/codex/test-astra/work/imports/cockpits/a320/XMLs/LandingGears/a320.mlg.left.xml",
+        "~/Documents/codex/test-astra/work/imports/cockpits/a320/Models/LandingGears/a320.mlg.left.ac",
+        "~/Documents/codex/test-astra/work/imports/cockpits/a320/XMLs/LandingGears/a320.mlg.tires.xml",
+        "~/Documents/codex/test-astra/work/imports/cockpits/a320/Models/LandingGears/a320.mlg.tires.ac",
+        "~/Documents/codex/test-astra/work/imports/cockpits/a320/XMLs/LandingGears/a320.mlg.right.xml",
+        "~/Documents/codex/test-astra/work/imports/cockpits/a320/Models/LandingGears/a320.mlg.right.ac"
       ],
       "missing": [],
       "warnings": [],
@@ -459,7 +459,7 @@
         }
       ],
       "modification": "Retained source landing-gear geometry only; original AC3D/XML transforms and UV/image bytes preserved. Runtime fitting maps each authentic wheel to the existing shared contact footprint.",
-      "output": "/Users/lee/Documents/codex/test-astra/public/models/gears/a320.glb",
+      "output": "~/Documents/codex/test-astra/public/models/gears/a320.glb",
       "bytes": 1601012,
       "triangles": 8159,
       "nodes": 53,
@@ -489,17 +489,17 @@
       "sourceMeshes": 29,
       "drawGroups": 29,
       "loaded": [
-        "/Users/lee/Documents/codex/test-astra/work/imports/airbus-native-gear-2026-10-22/a320-original-gears.xml",
-        "/Users/lee/Documents/codex/test-astra/work/imports/cockpits/a320/XMLs/LandingGears/a320.nlg.xml",
-        "/Users/lee/Documents/codex/test-astra/work/imports/cockpits/a320/Models/LandingGears/a320.nlg.ac",
-        "/Users/lee/Documents/codex/test-astra/work/imports/cockpits/a320/XMLs/LandingGears/a320.nlg.tires.xml",
-        "/Users/lee/Documents/codex/test-astra/work/imports/cockpits/a320/Models/LandingGears/a320.nlg.tires.ac",
-        "/Users/lee/Documents/codex/test-astra/work/imports/cockpits/a320/XMLs/LandingGears/a320.mlg.left.xml",
-        "/Users/lee/Documents/codex/test-astra/work/imports/cockpits/a320/Models/LandingGears/a320.mlg.left.ac",
-        "/Users/lee/Documents/codex/test-astra/work/imports/cockpits/a320/XMLs/LandingGears/a320.mlg.tires.xml",
-        "/Users/lee/Documents/codex/test-astra/work/imports/cockpits/a320/Models/LandingGears/a320.mlg.tires.ac",
-        "/Users/lee/Documents/codex/test-astra/work/imports/cockpits/a320/XMLs/LandingGears/a320.mlg.right.xml",
-        "/Users/lee/Documents/codex/test-astra/work/imports/cockpits/a320/Models/LandingGears/a320.mlg.right.ac"
+        "~/Documents/codex/test-astra/work/imports/airbus-native-gear-2026-10-22/a320-original-gears.xml",
+        "~/Documents/codex/test-astra/work/imports/cockpits/a320/XMLs/LandingGears/a320.nlg.xml",
+        "~/Documents/codex/test-astra/work/imports/cockpits/a320/Models/LandingGears/a320.nlg.ac",
+        "~/Documents/codex/test-astra/work/imports/cockpits/a320/XMLs/LandingGears/a320.nlg.tires.xml",
+        "~/Documents/codex/test-astra/work/imports/cockpits/a320/Models/LandingGears/a320.nlg.tires.ac",
+        "~/Documents/codex/test-astra/work/imports/cockpits/a320/XMLs/LandingGears/a320.mlg.left.xml",
+        "~/Documents/codex/test-astra/work/imports/cockpits/a320/Models/LandingGears/a320.mlg.left.ac",
+        "~/Documents/codex/test-astra/work/imports/cockpits/a320/XMLs/LandingGears/a320.mlg.tires.xml",
+        "~/Documents/codex/test-astra/work/imports/cockpits/a320/Models/LandingGears/a320.mlg.tires.ac",
+        "~/Documents/codex/test-astra/work/imports/cockpits/a320/XMLs/LandingGears/a320.mlg.right.xml",
+        "~/Documents/codex/test-astra/work/imports/cockpits/a320/Models/LandingGears/a320.mlg.right.ac"
       ],
       "missing": [],
       "warnings": [],
@@ -590,7 +590,7 @@
         }
       ],
       "modification": "Retained source landing-gear geometry only; original AC3D/XML transforms and UV/image bytes preserved. Runtime fitting maps each authentic wheel to the existing shared contact footprint.",
-      "output": "/Users/lee/Documents/codex/test-astra/public/models/gears/a321.glb",
+      "output": "~/Documents/codex/test-astra/public/models/gears/a321.glb",
       "bytes": 1383648,
       "triangles": 7692,
       "nodes": 138,
@@ -601,7 +601,7 @@
       "sourceMeshes": 8,
       "drawGroups": 8,
       "loaded": [
-        "/Users/lee/Documents/codex/test-astra/work/imports/cockpits/a321/Models/a321-231.ac"
+        "~/Documents/codex/test-astra/work/imports/cockpits/a321/Models/a321-231.ac"
       ],
       "missing": [],
       "warnings": [],
@@ -649,7 +649,7 @@
       ],
       "sourceNodes": [],
       "modification": "Retained source landing-gear geometry only; original AC3D/XML transforms and UV/image bytes preserved. Runtime fitting maps each authentic wheel to the existing shared contact footprint.",
-      "output": "/Users/lee/Documents/codex/test-astra/public/models/gears/a333.glb",
+      "output": "~/Documents/codex/test-astra/public/models/gears/a333.glb",
       "bytes": 1542932,
       "triangles": 13387,
       "nodes": 126,
@@ -660,7 +660,7 @@
       "sourceMeshes": 21,
       "drawGroups": 21,
       "loaded": [
-        "/Users/lee/Documents/codex/test-astra/work/imports/cockpits/a333/Models/a330-300-main.ac"
+        "~/Documents/codex/test-astra/work/imports/cockpits/a333/Models/a330-300-main.ac"
       ],
       "missing": [],
       "warnings": [],
@@ -709,7 +709,7 @@
       ],
       "sourceNodes": [],
       "modification": "Retained source landing-gear geometry only; original AC3D/XML transforms and UV/image bytes preserved. Runtime fitting maps each authentic wheel to the existing shared contact footprint.",
-      "output": "/Users/lee/Documents/codex/test-astra/public/models/gears/a343.glb",
+      "output": "~/Documents/codex/test-astra/public/models/gears/a343.glb",
       "bytes": 682556,
       "triangles": 5098,
       "nodes": 208,
@@ -720,7 +720,7 @@
       "sourceMeshes": 56,
       "drawGroups": 56,
       "loaded": [
-        "/Users/lee/Documents/codex/test-astra/work/imports/cockpits/a343/Models/A340-313X.ac"
+        "~/Documents/codex/test-astra/work/imports/cockpits/a343/Models/A340-313X.ac"
       ],
       "missing": [],
       "warnings": [],
@@ -769,7 +769,7 @@
       ],
       "sourceNodes": [],
       "modification": "Retained source landing-gear geometry only; original AC3D/XML transforms and UV/image bytes preserved. Runtime fitting maps each authentic wheel to the existing shared contact footprint.",
-      "output": "/Users/lee/Documents/codex/test-astra/public/models/gears/a346.glb",
+      "output": "~/Documents/codex/test-astra/public/models/gears/a346.glb",
       "bytes": 764588,
       "triangles": 5750,
       "nodes": 284,
@@ -780,7 +780,7 @@
       "sourceMeshes": 65,
       "drawGroups": 65,
       "loaded": [
-        "/Users/lee/Documents/codex/test-astra/work/imports/livery-fleet-2026-10-22/a346/Models/A340-600HGW.ac"
+        "~/Documents/codex/test-astra/work/imports/livery-fleet-2026-10-22/a346/Models/A340-600HGW.ac"
       ],
       "missing": [],
       "warnings": [],
@@ -901,7 +901,7 @@
         }
       ],
       "modification": "Retained source landing-gear geometry only; original AC3D/XML transforms and UV/image bytes preserved. Runtime fitting maps each authentic wheel to the existing shared contact footprint.",
-      "output": "/Users/lee/Documents/codex/test-astra/public/models/gears/a350.glb",
+      "output": "~/Documents/codex/test-astra/public/models/gears/a350.glb",
       "bytes": 3330952,
       "triangles": 28453,
       "nodes": 142,
@@ -912,7 +912,7 @@
       "sourceMeshes": 14,
       "drawGroups": 14,
       "loaded": [
-        "/Users/lee/Documents/codex/test-astra/work/imports/cockpits/a350/Models/A350XWB-900.ac"
+        "~/Documents/codex/test-astra/work/imports/cockpits/a350/Models/A350XWB-900.ac"
       ],
       "missing": [],
       "warnings": [],
@@ -1225,7 +1225,7 @@
         }
       ],
       "modification": "Retained source landing-gear geometry only; original AC3D/XML transforms and UV/image bytes preserved. Runtime fitting maps each authentic wheel to the existing shared contact footprint.",
-      "output": "/Users/lee/Documents/codex/test-astra/public/models/gears/a380.glb",
+      "output": "~/Documents/codex/test-astra/public/models/gears/a380.glb",
       "bytes": 796176,
       "triangles": 7752,
       "nodes": 86,
@@ -1236,7 +1236,7 @@
       "sourceMeshes": 52,
       "drawGroups": 52,
       "loaded": [
-        "/Users/lee/Documents/codex/test-astra/work/imports/cockpits/a380/Models/a380.ac"
+        "~/Documents/codex/test-astra/work/imports/cockpits/a380/Models/a380.ac"
       ],
       "missing": [],
       "warnings": [],
@@ -1332,7 +1332,7 @@
         }
       ],
       "modification": "Retained source landing-gear geometry only; original AC3D/XML transforms and UV/image bytes preserved. Runtime fitting maps each authentic wheel to the existing shared contact footprint.",
-      "output": "/Users/lee/Documents/codex/test-astra/public/models/gears/c182.glb",
+      "output": "~/Documents/codex/test-astra/public/models/gears/c182.glb",
       "bytes": 3652508,
       "triangles": 7560,
       "nodes": 92,
@@ -1343,7 +1343,7 @@
       "sourceMeshes": 9,
       "drawGroups": 9,
       "loaded": [
-        "/Users/lee/Documents/codex/test-astra/work/imports/cockpits/c182/Models/c182s.ac"
+        "~/Documents/codex/test-astra/work/imports/cockpits/c182/Models/c182s.ac"
       ],
       "missing": [],
       "warnings": [],

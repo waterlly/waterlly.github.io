@@ -1,5 +1,5 @@
 {
-  "output": "/Users/lee/Documents/codex/test-astra/public/cabins/a380.glb",
+  "output": "~/Documents/codex/test-astra/public/cabins/a380.glb",
   "bytes": 13554648,
   "triangles": 360762,
   "nodes": 3,
@@ -71,9 +71,9 @@
   "sourceMeshes": 3533,
   "drawGroups": 2,
   "loaded": [
-    "/Users/lee/Documents/codex/test-astra/work/imports/cockpits/a380/.skybound-cabin-a380.xml",
-    "/Users/lee/Documents/codex/test-astra/work/imports/cockpits/a380/XML/cabin.xml",
-    "/Users/lee/Documents/codex/test-astra/work/imports/cockpits/a380/Models/cabin02.ac"
+    "~/Documents/codex/test-astra/work/imports/cockpits/a380/.skybound-cabin-a380.xml",
+    "~/Documents/codex/test-astra/work/imports/cockpits/a380/XML/cabin.xml",
+    "~/Documents/codex/test-astra/work/imports/cockpits/a380/Models/cabin02.ac"
   ],
   "missing": [],
   "warnings": [],

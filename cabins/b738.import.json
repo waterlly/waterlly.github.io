@@ -1,5 +1,5 @@
 {
-  "output": "/Users/lee/Documents/codex/test-astra/public/cabins/b738.glb",
+  "output": "~/Documents/codex/test-astra/public/cabins/b738.glb",
   "bytes": 3992276,
   "triangles": 73560,
   "nodes": 16,
@@ -10,10 +10,10 @@
   "sourceMeshes": 71,
   "drawGroups": 15,
   "loaded": [
-    "/Users/lee/Documents/codex/test-astra/work/imports/cabin-research/YV3399--737-800YV/.skybound-cabin-b738.xml",
-    "/Users/lee/Documents/codex/test-astra/work/imports/cabin-research/YV3399--737-800YV/Models/737-800.ac",
-    "/Users/lee/Documents/codex/test-astra/work/imports/cabin-research/YV3399--737-800YV/Models/seats/passengers/passenger-seating.xml",
-    "/Users/lee/Documents/codex/test-astra/work/imports/cabin-research/YV3399--737-800YV/Models/seats/passengers/738PassengerSeats.ac"
+    "~/Documents/codex/test-astra/work/imports/cabin-research/YV3399--737-800YV/.skybound-cabin-b738.xml",
+    "~/Documents/codex/test-astra/work/imports/cabin-research/YV3399--737-800YV/Models/737-800.ac",
+    "~/Documents/codex/test-astra/work/imports/cabin-research/YV3399--737-800YV/Models/seats/passengers/passenger-seating.xml",
+    "~/Documents/codex/test-astra/work/imports/cabin-research/YV3399--737-800YV/Models/seats/passengers/738PassengerSeats.ac"
   ],
   "missing": [],
   "warnings": [],

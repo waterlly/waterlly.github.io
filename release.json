@@ -1,10 +1,18 @@
 {
-  "release": "2026-12-11",
-  "revision": "all-pending-airports-autopilot-flaps-gear",
+  "release": "2026-12-14",
+  "revision": "skybound-golden-hour",
   "site": "https://waterlly.github.io/",
   "profile": "github-pages",
   "systems": "21 experimental aircraft models; not full real-aircraft validation",
   "features": [
+    "golden-hour skies and photo camera (H)",
+    "layered overcast, visible precipitation and wet runway shading",
+    "21 aircraft light layouts and runway lighting aligned to surveyed runway geometry",
+    "interactive hangar and local flight log",
+    "precision steering, final approach and touchdown readouts",
+    "follow map and great-circle flight planning",
+    "level-turn and jet climb missions",
+    "faster ground contact solver and adaptive HD rendering",
     "trim-balanced ALT/VS and net-pitch protection",
     "unrestricted finite altitude selection",
     "wind-aware flyable route turns and reverse-heading route acquisition",
@@ -30,8 +38,8 @@
   ],
   "accountsEnabled": false,
   "multiplayerEnabled": false,
-  "sourceArchive": "source/skybound-2026-12-11-all-pending.zip",
-  "sourceSha256": "eb99ae33d704fb8f330e0bb38dfa5e7e42582655e4e61b51855f4a68209e9ee5",
+  "sourceArchive": "source/skybound-2026-12-14-visuals.zip",
+  "sourceSha256": "5a496f79e7fb23e207f815b43b6019e2381e16599a2632e5e23eecb0681a1645",
   "airportFacilities": {
     "scope": "global tagged OSM terminal geometry, terminal nodes and jet-bridge ways",
     "completeExtracts": {
@@ -72,15 +80,8 @@
     "build": "passed",
     "typescript": "passed",
     "flightLint": "passed",
-    "staticBrowserTests": 15,
-    "runtimeFullRun": {
-      "tests": 1977,
-      "initialPassed": 1970,
-      "initialFailed": 7,
-      "allSevenCorrectedAndTargetedRetestsPassed": true
-    },
-    "finalCoreRegression": 52,
-    "mainGearAttachmentAndRelatedRegression": 34,
-    "globalLintNote": "Existing unrelated app/math rules remain outside this flight release validation; no claim of a clean global audit or full real-aircraft certification."
+    "focusedNodeTests": 181,
+    "localBrowserTests": 26,
+    "staticBrowserTests": 6
   }
 }

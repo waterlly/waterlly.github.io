@@ -1,5 +1,5 @@
 {
-  "output": "/Users/lee/Documents/codex/test-astra/public/cabins/b707.glb",
+  "output": "~/Documents/codex/test-astra/public/cabins/b707.glb",
   "bytes": 552136,
   "triangles": 4885,
   "nodes": 5,
@@ -10,10 +10,10 @@
   "sourceMeshes": 4,
   "drawGroups": 4,
   "loaded": [
-    "/Users/lee/Documents/codex/test-astra/work/imports/cockpits/b707/.skybound-cabin-b707.xml",
-    "/Users/lee/Documents/codex/test-astra/work/imports/cockpits/b707/Models/cabin.ac",
-    "/Users/lee/Documents/codex/test-astra/work/imports/cockpits/b707/Models/Cockpit/Equipment/seats/seatspass.xml",
-    "/Users/lee/Documents/codex/test-astra/work/imports/cockpits/b707/Models/Cockpit/Equipment/seats/seatspass.ac"
+    "~/Documents/codex/test-astra/work/imports/cockpits/b707/.skybound-cabin-b707.xml",
+    "~/Documents/codex/test-astra/work/imports/cockpits/b707/Models/cabin.ac",
+    "~/Documents/codex/test-astra/work/imports/cockpits/b707/Models/Cockpit/Equipment/seats/seatspass.xml",
+    "~/Documents/codex/test-astra/work/imports/cockpits/b707/Models/Cockpit/Equipment/seats/seatspass.ac"
   ],
   "missing": [],
   "warnings": [],

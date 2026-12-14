@@ -33,7 +33,7 @@
   "sourceMeshes": 12,
   "drawGroups": 12,
   "loaded": [
-    "/Users/lee/Documents/codex/test-astra/work/imports/cockpits/md11/Models/MD-11.ac"
+    "~/Documents/codex/test-astra/work/imports/cockpits/md11/Models/MD-11.ac"
   ],
   "missing": [],
   "warnings": []

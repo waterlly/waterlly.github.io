@@ -1,5 +1,5 @@
 {
-  "output": "/Users/lee/Documents/codex/test-astra/public/cabins/a320.glb",
+  "output": "~/Documents/codex/test-astra/public/cabins/a320.glb",
   "bytes": 4005364,
   "triangles": 52552,
   "nodes": 10,
@@ -10,9 +10,9 @@
   "sourceMeshes": 25,
   "drawGroups": 9,
   "loaded": [
-    "/Users/lee/Documents/codex/test-astra/work/imports/cockpits/a320/.skybound-cabin-a320.xml",
-    "/Users/lee/Documents/codex/test-astra/work/imports/cockpits/a320/XMLs/Interior/a320.interior.xml",
-    "/Users/lee/Documents/codex/test-astra/work/imports/cockpits/a320/Models/Interior/a320.interior.ac"
+    "~/Documents/codex/test-astra/work/imports/cockpits/a320/.skybound-cabin-a320.xml",
+    "~/Documents/codex/test-astra/work/imports/cockpits/a320/XMLs/Interior/a320.interior.xml",
+    "~/Documents/codex/test-astra/work/imports/cockpits/a320/Models/Interior/a320.interior.ac"
   ],
   "missing": [],
   "warnings": [],

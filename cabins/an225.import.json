@@ -1,5 +1,5 @@
 {
-  "output": "/Users/lee/Documents/codex/test-astra/public/cabins/an225.glb",
+  "output": "~/Documents/codex/test-astra/public/cabins/an225.glb",
   "bytes": 2102332,
   "triangles": 1466,
   "nodes": 5,
@@ -10,9 +10,9 @@
   "sourceMeshes": 8,
   "drawGroups": 4,
   "loaded": [
-    "/Users/lee/Documents/codex/test-astra/work/imports/cockpits/an225/.skybound-cabin-an225.xml",
-    "/Users/lee/Documents/codex/test-astra/work/imports/cockpits/an225/Models/Interior/interior.xml",
-    "/Users/lee/Documents/codex/test-astra/work/imports/cockpits/an225/Models/Interior/an-225interior-48b.ac"
+    "~/Documents/codex/test-astra/work/imports/cockpits/an225/.skybound-cabin-an225.xml",
+    "~/Documents/codex/test-astra/work/imports/cockpits/an225/Models/Interior/interior.xml",
+    "~/Documents/codex/test-astra/work/imports/cockpits/an225/Models/Interior/an-225interior-48b.ac"
   ],
   "missing": [],
   "warnings": [],

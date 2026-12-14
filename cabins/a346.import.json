@@ -1,5 +1,5 @@
 {
-  "output": "/Users/lee/Documents/codex/test-astra/public/cabins/a346.glb",
+  "output": "~/Documents/codex/test-astra/public/cabins/a346.glb",
   "bytes": 4346464,
   "triangles": 72119,
   "nodes": 7,
@@ -10,10 +10,10 @@
   "sourceMeshes": 1369,
   "drawGroups": 6,
   "loaded": [
-    "/Users/lee/Documents/codex/test-astra/work/imports/livery-fleet-2026-10-22/a346/.skybound-cabin-a346.xml",
-    "/Users/lee/Documents/codex/test-astra/work/imports/livery-fleet-2026-10-22/a346/Models/interior/interior.xml",
-    "/Users/lee/Documents/codex/test-astra/work/imports/livery-fleet-2026-10-22/a346/Models/interior/cabin.ac",
-    "/Users/lee/Documents/codex/test-astra/work/imports/livery-fleet-2026-10-22/a346/Models/interior/seating.ac"
+    "~/Documents/codex/test-astra/work/imports/livery-fleet-2026-10-22/a346/.skybound-cabin-a346.xml",
+    "~/Documents/codex/test-astra/work/imports/livery-fleet-2026-10-22/a346/Models/interior/interior.xml",
+    "~/Documents/codex/test-astra/work/imports/livery-fleet-2026-10-22/a346/Models/interior/cabin.ac",
+    "~/Documents/codex/test-astra/work/imports/livery-fleet-2026-10-22/a346/Models/interior/seating.ac"
   ],
   "missing": [],
   "warnings": [],

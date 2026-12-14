@@ -1,5 +1,5 @@
 {
-  "output": "/Users/lee/Documents/codex/test-astra/public/cabins/a343.glb",
+  "output": "~/Documents/codex/test-astra/public/cabins/a343.glb",
   "bytes": 7801632,
   "triangles": 126077,
   "nodes": 8,
@@ -10,11 +10,11 @@
   "sourceMeshes": 2428,
   "drawGroups": 7,
   "loaded": [
-    "/Users/lee/Documents/codex/test-astra/work/imports/cockpits/a343/.skybound-cabin-a343.xml",
-    "/Users/lee/Documents/codex/test-astra/work/imports/cockpits/a343/Models/Interior/interior.xml",
-    "/Users/lee/Documents/codex/test-astra/work/imports/cockpits/a343/Models/Interior/cabin.ac",
-    "/Users/lee/Documents/codex/test-astra/work/imports/cockpits/a343/Models/Interior/seating.ac",
-    "/Users/lee/Documents/codex/test-astra/work/imports/cockpits/a343/Models/Interior/ground.ac"
+    "~/Documents/codex/test-astra/work/imports/cockpits/a343/.skybound-cabin-a343.xml",
+    "~/Documents/codex/test-astra/work/imports/cockpits/a343/Models/Interior/interior.xml",
+    "~/Documents/codex/test-astra/work/imports/cockpits/a343/Models/Interior/cabin.ac",
+    "~/Documents/codex/test-astra/work/imports/cockpits/a343/Models/Interior/seating.ac",
+    "~/Documents/codex/test-astra/work/imports/cockpits/a343/Models/Interior/ground.ac"
   ],
   "missing": [],
   "warnings": [],

@@ -1,5 +1,5 @@
 {
-  "output": "/Users/lee/Documents/codex/test-astra/public/cabins/b757.glb",
+  "output": "~/Documents/codex/test-astra/public/cabins/b757.glb",
   "bytes": 18083780,
   "triangles": 338121,
   "nodes": 16,
@@ -10,13 +10,13 @@
   "sourceMeshes": 778,
   "drawGroups": 15,
   "loaded": [
-    "/Users/lee/Documents/codex/test-astra/work/imports/cockpits/b757/.skybound-cabin-b757.xml",
-    "/Users/lee/Documents/codex/test-astra/work/imports/cockpits/b757/Models/cabin.ac",
-    "/Users/lee/Documents/codex/test-astra/work/imports/cockpits/b757/Models/seats/seats.xml",
-    "/Users/lee/Documents/codex/test-astra/work/imports/cockpits/b757/Models/seats/staff.ac",
-    "/Users/lee/Documents/codex/test-astra/work/imports/cockpits/b757/Models/seats/seats_business.ac",
-    "/Users/lee/Documents/codex/test-astra/work/imports/cockpits/b757/Models/seats/seats2.ac",
-    "/Users/lee/Documents/codex/test-astra/work/imports/cockpits/b757/Models/seats/seats.ac"
+    "~/Documents/codex/test-astra/work/imports/cockpits/b757/.skybound-cabin-b757.xml",
+    "~/Documents/codex/test-astra/work/imports/cockpits/b757/Models/cabin.ac",
+    "~/Documents/codex/test-astra/work/imports/cockpits/b757/Models/seats/seats.xml",
+    "~/Documents/codex/test-astra/work/imports/cockpits/b757/Models/seats/staff.ac",
+    "~/Documents/codex/test-astra/work/imports/cockpits/b757/Models/seats/seats_business.ac",
+    "~/Documents/codex/test-astra/work/imports/cockpits/b757/Models/seats/seats2.ac",
+    "~/Documents/codex/test-astra/work/imports/cockpits/b757/Models/seats/seats.ac"
   ],
   "missing": [],
   "warnings": [],

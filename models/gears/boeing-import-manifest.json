@@ -20,7 +20,7 @@
       ],
       "licensePath": "/models/gears/b748-COPYING.txt",
       "sha256": "38272f83ec75924b9c23f88af6ef9f30d0444e5d9f949133caaee2df2d9c1acc",
-      "output": "/Users/lee/Documents/codex/test-astra/public/models/gears/b748.glb",
+      "output": "~/Documents/codex/test-astra/public/models/gears/b748.glb",
       "bytes": 972844,
       "triangles": 9112,
       "nodes": 62,
@@ -31,7 +31,7 @@
       "sourceMeshes": 50,
       "drawGroups": 50,
       "loaded": [
-        "/Users/lee/Documents/codex/test-astra/work/imports/cockpits/b748/Models/747-8i_gear.ac"
+        "~/Documents/codex/test-astra/work/imports/cockpits/b748/Models/747-8i_gear.ac"
       ],
       "missing": [],
       "warnings": []
@@ -55,7 +55,7 @@
       ],
       "licensePath": "/models/gears/b707-COPYING.txt",
       "sha256": "3758e96b9fed42ecd6d3c8e5dafb138bf9a3391b59186dc8318eb35c86b69ddb",
-      "output": "/Users/lee/Documents/codex/test-astra/public/models/gears/b707.glb",
+      "output": "~/Documents/codex/test-astra/public/models/gears/b707.glb",
       "bytes": 1699328,
       "triangles": 10225,
       "nodes": 25,
@@ -66,9 +66,9 @@
       "sourceMeshes": 17,
       "drawGroups": 17,
       "loaded": [
-        "/Users/lee/Documents/codex/test-astra/work/imports/boeing-local-2026-10-22/b707-gear.xml",
-        "/Users/lee/Documents/codex/test-astra/work/imports/cockpits/b707/Models/707.ac",
-        "/Users/lee/Documents/codex/test-astra/work/imports/cockpits/b707/Models/wheels.ac"
+        "~/Documents/codex/test-astra/work/imports/boeing-local-2026-10-22/b707-gear.xml",
+        "~/Documents/codex/test-astra/work/imports/cockpits/b707/Models/707.ac",
+        "~/Documents/codex/test-astra/work/imports/cockpits/b707/Models/wheels.ac"
       ],
       "missing": [],
       "warnings": []
@@ -104,7 +104,7 @@
       ],
       "licensePath": "/models/gears/b738-COPYING.txt",
       "sha256": "c93d9ab790132c6242c1051728bfc58a34edd43861c7fba8618fe06c875b1d1a",
-      "output": "/Users/lee/Documents/codex/test-astra/public/models/gears/b738.glb",
+      "output": "~/Documents/codex/test-astra/public/models/gears/b738.glb",
       "bytes": 979540,
       "triangles": 9852,
       "nodes": 55,
@@ -115,10 +115,10 @@
       "sourceMeshes": 36,
       "drawGroups": 36,
       "loaded": [
-        "/Users/lee/Documents/codex/test-astra/work/imports/boeing-local-2026-10-22/b738-gear.xml",
-        "/Users/lee/Documents/codex/test-astra/work/imports/cockpits/b738/Models/nosegear.ac",
-        "/Users/lee/Documents/codex/test-astra/work/imports/cockpits/b738/Models/LWing.ac",
-        "/Users/lee/Documents/codex/test-astra/work/imports/cockpits/b738/Models/RWing.ac"
+        "~/Documents/codex/test-astra/work/imports/boeing-local-2026-10-22/b738-gear.xml",
+        "~/Documents/codex/test-astra/work/imports/cockpits/b738/Models/nosegear.ac",
+        "~/Documents/codex/test-astra/work/imports/cockpits/b738/Models/LWing.ac",
+        "~/Documents/codex/test-astra/work/imports/cockpits/b738/Models/RWing.ac"
       ],
       "missing": [],
       "warnings": []
@@ -154,7 +154,7 @@
       ],
       "licensePath": "/models/gears/b739-COPYING.txt",
       "sha256": "7238f27700c3cd1855fddd69651468bc55eafe9740e324f07fed897b1fb4dc1d",
-      "output": "/Users/lee/Documents/codex/test-astra/public/models/gears/b739.glb",
+      "output": "~/Documents/codex/test-astra/public/models/gears/b739.glb",
       "bytes": 979540,
       "triangles": 9852,
       "nodes": 55,
@@ -165,10 +165,10 @@
       "sourceMeshes": 36,
       "drawGroups": 36,
       "loaded": [
-        "/Users/lee/Documents/codex/test-astra/work/imports/boeing-local-2026-10-22/b739-gear.xml",
-        "/Users/lee/Documents/codex/test-astra/work/imports/cockpits/b738/Models/nosegear.ac",
-        "/Users/lee/Documents/codex/test-astra/work/imports/cockpits/b738/Models/LWing.ac",
-        "/Users/lee/Documents/codex/test-astra/work/imports/cockpits/b738/Models/RWing.ac"
+        "~/Documents/codex/test-astra/work/imports/boeing-local-2026-10-22/b739-gear.xml",
+        "~/Documents/codex/test-astra/work/imports/cockpits/b738/Models/nosegear.ac",
+        "~/Documents/codex/test-astra/work/imports/cockpits/b738/Models/LWing.ac",
+        "~/Documents/codex/test-astra/work/imports/cockpits/b738/Models/RWing.ac"
       ],
       "missing": [],
       "warnings": []
@@ -192,7 +192,7 @@
       ],
       "licensePath": "/models/gears/b757-COPYING.txt",
       "sha256": "0498ecb27189000e9176263b7e9241edda347852ae1ed04db93754930b326ed4",
-      "output": "/Users/lee/Documents/codex/test-astra/public/models/gears/b757.glb",
+      "output": "~/Documents/codex/test-astra/public/models/gears/b757.glb",
       "bytes": 5542900,
       "triangles": 54414,
       "nodes": 38,
@@ -203,7 +203,7 @@
       "sourceMeshes": 26,
       "drawGroups": 26,
       "loaded": [
-        "/Users/lee/Documents/codex/test-astra/work/imports/cockpits/b757/Models/757-200.ac"
+        "~/Documents/codex/test-astra/work/imports/cockpits/b757/Models/757-200.ac"
       ],
       "missing": [],
       "warnings": []
@@ -227,7 +227,7 @@
       ],
       "licensePath": "/models/gears/b773-COPYING.txt",
       "sha256": "c2f64bd7a323c0ee9b0b72517f687fd1ea5d5eff08284f6e04abf745aeca959b",
-      "output": "/Users/lee/Documents/codex/test-astra/public/models/gears/b773.glb",
+      "output": "~/Documents/codex/test-astra/public/models/gears/b773.glb",
       "bytes": 1372660,
       "triangles": 10276,
       "nodes": 64,
@@ -238,7 +238,7 @@
       "sourceMeshes": 36,
       "drawGroups": 41,
       "loaded": [
-        "/Users/lee/Documents/codex/test-astra/work/imports/cockpits/b773/Models/777-300ER.ac"
+        "~/Documents/codex/test-astra/work/imports/cockpits/b773/Models/777-300ER.ac"
       ],
       "missing": [],
       "warnings": []
@@ -262,7 +262,7 @@
       ],
       "licensePath": "/models/gears/b787-COPYING.txt",
       "sha256": "99cd53467534187b1e8bbf089e0834975238ca4ec24fb5aef2fdbb498d38650c",
-      "output": "/Users/lee/Documents/codex/test-astra/public/models/gears/b787.glb",
+      "output": "~/Documents/codex/test-astra/public/models/gears/b787.glb",
       "bytes": 1516108,
       "triangles": 13389,
       "nodes": 27,
@@ -273,7 +273,7 @@
       "sourceMeshes": 21,
       "drawGroups": 21,
       "loaded": [
-        "/Users/lee/Documents/codex/test-astra/work/imports/cockpits/b787/Models/787-8.ac"
+        "~/Documents/codex/test-astra/work/imports/cockpits/b787/Models/787-8.ac"
       ],
       "missing": [],
       "warnings": []
@@ -297,7 +297,7 @@
       ],
       "licensePath": "/models/gears/b789-COPYING.txt",
       "sha256": "99cd53467534187b1e8bbf089e0834975238ca4ec24fb5aef2fdbb498d38650c",
-      "output": "/Users/lee/Documents/codex/test-astra/public/models/gears/b789.glb",
+      "output": "~/Documents/codex/test-astra/public/models/gears/b789.glb",
       "bytes": 1516108,
       "triangles": 13389,
       "nodes": 27,
@@ -308,7 +308,7 @@
       "sourceMeshes": 21,
       "drawGroups": 21,
       "loaded": [
-        "/Users/lee/Documents/codex/test-astra/work/imports/cockpits/b787/Models/787-8.ac"
+        "~/Documents/codex/test-astra/work/imports/cockpits/b787/Models/787-8.ac"
       ],
       "missing": [],
       "warnings": []
@@ -332,7 +332,7 @@
       ],
       "licensePath": "/models/gears/b38m-COPYING.txt",
       "sha256": "384bfd7db459551c169ce2b7f810f92835657b812d812840a5ad6261c4cf3489",
-      "output": "/Users/lee/Documents/codex/test-astra/public/models/gears/b38m.glb",
+      "output": "~/Documents/codex/test-astra/public/models/gears/b38m.glb",
       "bytes": 1587772,
       "triangles": 15404,
       "nodes": 30,
@@ -343,7 +343,7 @@
       "sourceMeshes": 28,
       "drawGroups": 32,
       "loaded": [
-        "/Users/lee/Documents/codex/test-astra/work/imports/cockpits/b38m/Models/737-8.ac"
+        "~/Documents/codex/test-astra/work/imports/cockpits/b38m/Models/737-8.ac"
       ],
       "missing": [],
       "warnings": []
@@ -367,7 +367,7 @@
       ],
       "licensePath": "/models/gears/md11-COPYING.txt",
       "sha256": "88055125d1b441c5ded9fbacaef12955122d13a1b7f50bdcba45eb6f249c67cd",
-      "output": "/Users/lee/Documents/codex/test-astra/public/models/gears/md11.glb",
+      "output": "~/Documents/codex/test-astra/public/models/gears/md11.glb",
       "bytes": 4872340,
       "triangles": 44644,
       "nodes": 36,
@@ -378,7 +378,7 @@
       "sourceMeshes": 31,
       "drawGroups": 31,
       "loaded": [
-        "/Users/lee/Documents/codex/test-astra/work/imports/cockpits/md11/Models/MD-11.ac"
+        "~/Documents/codex/test-astra/work/imports/cockpits/md11/Models/MD-11.ac"
       ],
       "missing": [],
       "warnings": []
@@ -402,7 +402,7 @@
       ],
       "licensePath": "/models/gears/an225-COPYING.txt",
       "sha256": "f01017e4541a82fae422f485a41cb2c54e859e649cc95adc31a8a4ac54f09af9",
-      "output": "/Users/lee/Documents/codex/test-astra/public/models/gears/an225.glb",
+      "output": "~/Documents/codex/test-astra/public/models/gears/an225.glb",
       "bytes": 2143532,
       "triangles": 6400,
       "nodes": 85,
@@ -413,7 +413,7 @@
       "sourceMeshes": 80,
       "drawGroups": 80,
       "loaded": [
-        "/Users/lee/Documents/codex/test-astra/work/imports/cockpits/an225/Models/AN225-48.ac"
+        "~/Documents/codex/test-astra/work/imports/cockpits/an225/Models/AN225-48.ac"
       ],
       "missing": [],
       "warnings": []

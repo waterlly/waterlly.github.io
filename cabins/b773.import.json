@@ -1,5 +1,5 @@
 {
-  "output": "/Users/lee/Documents/codex/test-astra/public/cabins/b773.glb",
+  "output": "~/Documents/codex/test-astra/public/cabins/b773.glb",
   "bytes": 3942348,
   "triangles": 25383,
   "nodes": 12,
@@ -10,8 +10,8 @@
   "sourceMeshes": 13,
   "drawGroups": 11,
   "loaded": [
-    "/Users/lee/Documents/codex/test-astra/work/imports/cockpits/b773/.skybound-cabin-b773.xml",
-    "/Users/lee/Documents/codex/test-astra/work/imports/cockpits/b773/Models/777-300.ac"
+    "~/Documents/codex/test-astra/work/imports/cockpits/b773/.skybound-cabin-b773.xml",
+    "~/Documents/codex/test-astra/work/imports/cockpits/b773/Models/777-300.ac"
   ],
   "missing": [],
   "warnings": [],

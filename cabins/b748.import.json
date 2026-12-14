@@ -1,5 +1,5 @@
 {
-  "output": "/Users/lee/Documents/codex/test-astra/public/cabins/b748.glb",
+  "output": "~/Documents/codex/test-astra/public/cabins/b748.glb",
   "bytes": 3359588,
   "triangles": 54152,
   "nodes": 6,
@@ -10,8 +10,8 @@
   "sourceMeshes": 22,
   "drawGroups": 5,
   "loaded": [
-    "/Users/lee/Documents/codex/test-astra/work/imports/cabin-research/FirstOfficerDelta--747-8i/.skybound-cabin-b748.xml",
-    "/Users/lee/Documents/codex/test-astra/work/imports/cabin-research/FirstOfficerDelta--747-8i/.skybound-b748-interior.ac"
+    "~/Documents/codex/test-astra/work/imports/cabin-research/FirstOfficerDelta--747-8i/.skybound-cabin-b748.xml",
+    "~/Documents/codex/test-astra/work/imports/cabin-research/FirstOfficerDelta--747-8i/.skybound-b748-interior.ac"
   ],
   "missing": [],
   "warnings": [],

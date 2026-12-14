@@ -4,7 +4,7 @@
   "systemLimitations": "Imported FlightGear cockpit geometry and source textures are retained. FlightGear switch logic, avionics computers and original instrument animations remain static. Selected independent display surfaces receive basic simulator live readouts; this is not a complete aircraft-specific systems simulation. Original modeled pilot controls now follow local pitch/roll commands; this does not implement FlightGear systems.",
   "sharedDependencies": [
     {
-      "directory": "/Users/lee/Documents/codex/test-astra/work/imports/cockpits/fgdata",
+      "directory": "~/Documents/codex/test-astra/work/imports/cockpits/fgdata",
       "repository": "https://github.com/FGDATA/fgdata",
       "commit": "e41d83b90f80b88b28a2027aa9caa6e02ae0d64a",
       "paths": [

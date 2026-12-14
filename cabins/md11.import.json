@@ -1,5 +1,5 @@
 {
-  "output": "/Users/lee/Documents/codex/test-astra/public/cabins/md11.glb",
+  "output": "~/Documents/codex/test-astra/public/cabins/md11.glb",
   "bytes": 467364,
   "triangles": 16133,
   "nodes": 4,
@@ -10,8 +10,8 @@
   "sourceMeshes": 12,
   "drawGroups": 3,
   "loaded": [
-    "/Users/lee/Documents/codex/test-astra/work/imports/cockpits/md11/.skybound-cabin-md11.xml",
-    "/Users/lee/Documents/codex/test-astra/work/imports/cockpits/md11/Models/Cabin/cargo_area.ac"
+    "~/Documents/codex/test-astra/work/imports/cockpits/md11/.skybound-cabin-md11.xml",
+    "~/Documents/codex/test-astra/work/imports/cockpits/md11/Models/Cabin/cargo_area.ac"
   ],
   "missing": [],
   "warnings": [],
