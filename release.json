@@ -34,12 +34,13 @@
     "validated numeric controls",
     "paused feedback synchronization",
     "backward-compatible replay",
-    "flyable route turns and landing damping"
+    "flyable route turns and landing damping",
+    "bounded Esri imagery retry with offline fallback"
   ],
   "accountsEnabled": false,
   "multiplayerEnabled": false,
   "sourceArchive": "source/skybound-2026-12-14-visuals.zip",
-  "sourceSha256": "5a496f79e7fb23e207f815b43b6019e2381e16599a2632e5e23eecb0681a1645",
+  "sourceSha256": "93f4cf1ec57532ed19351100b2261e3aeb8b8c807d72dd83758c9f9ed069d735",
   "airportFacilities": {
     "scope": "global tagged OSM terminal geometry, terminal nodes and jet-bridge ways",
     "completeExtracts": {
@@ -82,6 +83,8 @@
     "flightLint": "passed",
     "focusedNodeTests": 181,
     "localBrowserTests": 26,
-    "staticBrowserTests": 6
+    "staticBrowserTests": 6,
+    "cameraAndGlobeTests": 37,
+    "imageryFollowUpBrowserTests": 3
   }
 }
