@@ -4,6 +4,10 @@ Play: https://waterlly.github.io/
 
 Static release: 2026-12-14. Publish the root of main through GitHub Pages; .nojekyll preserves _next assets.
 
+Switch to Cockpit and select Deck to set heading, altitude, vertical speed or airspeed. Select NAV or HDG and ALT or V/S, then engage AP in flight. The panel leaves A/T independent on equipped aircraft. Press H to hide the interface from the pilot seat.
+
+Select a display to enlarge it. All 21 aircraft include the supplemental panel. Eighteen types also have live screens on the model. The C182, An-225 and 707 retain the original analog panel art. All 21 aircraft have model-specific panel textures. The A319, A320, 737-800 and 737-900 control panels show selected speed, heading, altitude and vertical speed. A319 and A320 pressure windows use fixed STD. Unmodelled 737 course selectors display dashes. Display brightness and panel illumination are separate. Rain on the windows follows the weather and atmosphere setting.
+
 Choose Golden hour under Environment for a local sunset with scattered clouds. Press H to frame the aircraft against the light. Drag to orbit, scroll to zoom and press H or Escape to return. Overcast and rain are simulated weather presets. Aircraft lights use the electrical state. Runway lights require a lighted runway and known elevation. The textured pavement uses the local base map with the flat ellipsoid.
 
 Inspect aircraft and liveries in the hangar. Hold Shift for 30% keyboard steering, switch to Follow on the navigation map and review up to 20 recent solo flights in the browser's local flight log. Replan restores the flight setup. Training and challenges include a level turn and a jet climb.
@@ -16,4 +20,4 @@ Flight systems and animation mechanisms remain experimental model adaptations, n
 
 This Pages site provides guest single-player. Accounts, multiplayer and chat require a separately deployed backend; the static site sends no account passwords to Pages and deploys no Node/Worker backend. Online scenery still requires internet and, where applicable, the user's own provider token.
 
-[Application and build source](source/skybound-2026-12-14-visuals.zip) · [FAR license](licenses/far-LICENSE.txt) · [FluidLab license and Required Notice](licenses/fluidlab-LICENSE.txt). This document does not relicense third-party components. Backend/development dependencies have outstanding advisories; no backend is part of this static release.
+[Application and build source](source/skybound-2026-12-14-cockpit.zip) · [FAR license](licenses/far-LICENSE.txt) · [FluidLab license and Required Notice](licenses/fluidlab-LICENSE.txt). This document does not relicense third-party components. Backend/development dependencies have outstanding advisories; no backend is part of this static release.
