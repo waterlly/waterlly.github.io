@@ -1,10 +1,17 @@
 {
-  "release": "2026-12-14",
-  "revision": "skybound-flight-deck",
+  "release": "2026-12-21",
+  "revision": "skybound-clouds-and-terminals",
   "site": "https://waterlly.github.io/",
   "profile": "github-pages",
   "systems": "21 experimental aircraft models; not full real-aircraft validation",
   "features": [
+    "interactive ground start guide, responding cockpit switches and animated flight crew",
+    "ocean reflection shading and surface waves",
+    "sunlit volume clouds and soft evening lighting",
+    "adaptive high-refresh rendering and interpolated poses",
+    "compressed cockpit downloads and standby loading",
+    "model-specific cockpit and belly repairs",
+    "glass curtain walls, metal roof panels and night lighting on surveyed terminal footprints",
     "model-specific cockpit panel textures for all 21 aircraft",
     "live selector windows on A319, A320, 737-800 and 737-900",
     "interactive flight deck with independent AP and A/T controls across 21 aircraft where equipped",
@@ -45,8 +52,8 @@
   ],
   "accountsEnabled": false,
   "multiplayerEnabled": false,
-  "sourceArchive": "source/skybound-2026-12-14-cockpit.zip",
-  "sourceSha256": "6433d5d0c66e5a6d001ab481df9d605cdf6ae6733a1cb64f62cfb035e9fdcb9e",
+  "sourceArchive": "source/skybound-2026-12-21-clouds.zip",
+  "sourceSha256": "bf37fbe1b204a2b0feff36f3dbaddfdee2d5c5b49bcb27ae0b6f6f43da39c93d",
   "airportFacilities": {
     "scope": "global tagged OSM terminal geometry, terminal nodes and jet-bridge ways",
     "completeExtracts": {
@@ -87,12 +94,9 @@
     "build": "passed",
     "typescript": "passed",
     "flightLint": "passed",
-    "focusedNodeTests": 311,
-    "autopilotAndCockpitRegressionTests": 453,
-    "powerAndModesTests": 69,
+    "focusedNodeTests": 458,
     "aircraftTested": 21,
-    "texturedCockpitTypes": 21,
-    "liveCockpitTypes": 18,
-    "staticBrowserTests": 42
+    "groundStartModelsTested": 21,
+    "cockpitTransportFiles": 20
   }
 }

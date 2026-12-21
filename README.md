@@ -2,7 +2,13 @@
 
 Play: https://waterlly.github.io/
 
-Static release: 2026-12-14. Publish the root of main through GitHub Pages; .nojekyll preserves _next assets.
+Static release: 2026-12-21. Publish the root of main through GitHub Pages; .nojekyll preserves _next assets.
+
+Open Systems when parked for the ground start guide. Each input changes the aircraft system, and motor starts require running simulation time. Flight crew, controls and start procedures are game adaptations. The sea surface uses a geographic mask and approximate sky and sun reflections. See [coastline attribution](maps/ocean-mask.source.json).
+
+Use Scattered or Golden hour for sunlit volume clouds. The animation loop adapts to observed browser timing up to a 180 FPS budget. Actual frame rate depends on the device and display. Aircraft physics retain a fixed 120 Hz timestep.
+
+Terminal buildings keep the surveyed outlines. Their facade materials are artistic interpretations based on airside photography from [AZUSA SEKKEI](https://www.azusasekkei.co.jp/en/work/view/514) and [Explore Paris](https://exploreparis.com/fr/6710-circuit-en-bus-a-l-aeroport-paris-charles-de-gaulle-voyage-au-coeur-de-notre-territoire.html). The cockpit export uses meshoptimizer and near-lossless WebP with original image dimensions and alpha. [Asset checksums](cockpits/delivery.json).
 
 Switch to Cockpit and select Deck to set heading, altitude, vertical speed or airspeed. Select NAV or HDG and ALT or V/S, then engage AP in flight. The panel leaves A/T independent on equipped aircraft. Press H to hide the interface from the pilot seat.
 
@@ -20,4 +26,4 @@ Flight systems and animation mechanisms remain experimental model adaptations, n
 
 This Pages site provides guest single-player. Accounts, multiplayer and chat require a separately deployed backend; the static site sends no account passwords to Pages and deploys no Node/Worker backend. Online scenery still requires internet and, where applicable, the user's own provider token.
 
-[Application and build source](source/skybound-2026-12-14-cockpit.zip) · [FAR license](licenses/far-LICENSE.txt) · [FluidLab license and Required Notice](licenses/fluidlab-LICENSE.txt). This document does not relicense third-party components. Backend/development dependencies have outstanding advisories; no backend is part of this static release.
+[Application and build source](source/skybound-2026-12-21-clouds.zip) · [FAR license](licenses/far-LICENSE.txt) · [FluidLab license and Required Notice](licenses/fluidlab-LICENSE.txt). This document does not relicense third-party components. Backend/development dependencies have outstanding advisories; no backend is part of this static release.

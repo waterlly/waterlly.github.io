@@ -1,0 +1,12 @@
+{
+  "dataset": "Natural Earth 1:10m Ocean",
+  "revision": "5.1.1",
+  "upstream": "https://naciscdn.org/naturalearth/10m/physical/ne_10m_ocean.zip",
+  "sourceSha256": "db626fcd5d50b096b156c78a2cc95011b39f32a61b4e47d147e3f7a77b8b2719",
+  "sha256": "14a431f7df78c511ed200191638cc36cfad4dc2d91b3186b463f8e7fd3373607",
+  "license": "Public domain",
+  "terms": "https://www.naturalearthdata.com/about/terms-of-use/",
+  "purpose": "Ocean reflections only. The terrain provider supplies elevations and collision data.",
+  "rasterization": "Even-odd scanline fill of ne_10m_ocean.shp at 96 cells per degree, WGS84. Cells touched by coastline samples at quarter-cell spacing are removed.",
+  "layout": "RGB8 2048x2048, origin southwest. The first 720x360 texels index half-degree tiles. Blue values 0, 64 and 128 mark land, ocean and mixed. For mixed tiles, red and green index a 12x12 block above row 359. Each texel stores 4x4 ocean bits in red then green, least significant bit first, west to east then south to north."
+}
