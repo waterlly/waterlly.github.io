@@ -4,7 +4,7 @@ Play: https://waterlly.github.io/
 
 Static release: 2026-12-21. Publish the root of main through GitHub Pages; .nojekyll preserves _next assets.
 
-Open Systems for a simulator video specific to the selected aircraft. A321XLR uses an A321LR reference and 777-300 uses 777-300ER. YouTube loads only on request. When parked, follow the highlighted controls in the ground start guide. Each input changes the aircraft system, and motor starts require running simulation time. Flight crew, controls and start procedures are game adaptations. The sea surface uses a geographic mask and approximate sky and sun reflections. See [coastline attribution](maps/ocean-mask.source.json).
+Choose a cold start at the gate or use the cold runway option in free flight. In Systems, select Start sequence or operate the highlighted controls manually. Each engine spools before ignition and stabilises at idle before the next starts. Stop assistance to take over remaining switches. The aircraft stays parked until you release the brake. Timing and start orders are game approximations, not aircraft operating procedures.
 
 Use Scattered or Golden hour for sunlit volume clouds. The animation loop adapts to observed browser timing up to a 180 FPS budget. Actual frame rate depends on the device and display. Aircraft physics retain a fixed 120 Hz timestep.
 
@@ -26,4 +26,4 @@ Flight systems and animation mechanisms remain experimental model adaptations, n
 
 This Pages site provides guest single-player. Accounts, multiplayer and chat require a separately deployed backend; the static site sends no account passwords to Pages and deploys no Node/Worker backend. Online scenery still requires internet and, where applicable, the user's own provider token.
 
-[Application and build source](source/skybound-2026-12-21-lessons.zip) · [FAR license](licenses/far-LICENSE.txt) · [FluidLab license and Required Notice](licenses/fluidlab-LICENSE.txt). This document does not relicense third-party components. Backend/development dependencies have outstanding advisories; no backend is part of this static release.
+[Application and build source](source/skybound-engine-start.zip) · [FAR license](licenses/far-LICENSE.txt) · [FluidLab license and Required Notice](licenses/fluidlab-LICENSE.txt). This document does not relicense third-party components. Backend/development dependencies have outstanding advisories; no backend is part of this static release.

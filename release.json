@@ -1,11 +1,11 @@
 {
   "release": "2026-12-21",
-  "revision": "skybound-start-lessons",
+  "revision": "skybound-engine-start",
   "site": "https://waterlly.github.io/",
   "profile": "github-pages",
   "systems": "21 experimental aircraft models; not full real-aircraft validation",
   "features": [
-    "21 selectable simulator video lessons linked to the live ground start guide",
+    "progressive engine start, independent rotation and spool sounds",
     "interactive ground start guide, responding cockpit switches and animated flight crew",
     "ocean reflection shading and surface waves",
     "sunlit volume clouds and soft evening lighting",
@@ -53,8 +53,8 @@
   ],
   "accountsEnabled": false,
   "multiplayerEnabled": false,
-  "sourceArchive": "source/skybound-2026-12-21-lessons.zip",
-  "sourceSha256": "6f623837f90e49342bcc9175cfb6c0147fa7a5069a84046afc21076596ea4628",
+  "sourceArchive": "source/skybound-engine-start.zip",
+  "sourceSha256": "f57ccc3e3d87f5a683e63332af5e948874e5dd3b2caa5e67fca206f29d7b99ae",
   "airportFacilities": {
     "scope": "global tagged OSM terminal geometry, terminal nodes and jet-bridge ways",
     "completeExtracts": {
@@ -95,7 +95,6 @@
     "build": "passed",
     "typescript": "passed",
     "flightLint": "passed",
-    "focusedNodeTests": 460,
     "aircraftTested": 21,
     "groundStartModelsTested": 21,
     "cockpitTransportFiles": 20
