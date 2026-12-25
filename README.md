@@ -2,9 +2,9 @@
 
 Play: https://waterlly.github.io/
 
-Static release: 2026-12-21. Publish the root of main through GitHub Pages; .nojekyll preserves _next assets.
+Static release: 2026-12-25. Publish the root of main through GitHub Pages; .nojekyll preserves _next assets.
 
-Choose a cold start at the gate or use the cold runway option in free flight. In Systems, select Start sequence or operate the highlighted controls manually. Each engine spools before ignition and stabilises at idle before the next starts. Stop assistance to take over remaining switches. The aircraft stays parked until you release the brake. Timing and start orders are game approximations, not aircraft operating procedures.
+Press F1 to hide flight overlays while keeping the current camera. Press F1 again or Escape to bring them back. Aircraft carry simplified exterior cockpit models with two crew members. Runway markings follow sampled terrain at paved airports. Choose a cold start at the gate or use the cold runway option in free flight. In Systems, select Start sequence or operate the highlighted controls manually. Each engine spools before ignition and stabilises at idle before the next starts. Stop assistance to take over remaining switches. The aircraft stays parked until you release the brake. Timing and start orders are game approximations, not aircraft operating procedures.
 
 Use Scattered or Golden hour for sunlit volume clouds. The animation loop adapts to observed browser timing up to a 180 FPS budget. Actual frame rate depends on the device and display. Aircraft physics retain a fixed 120 Hz timestep.
 
@@ -26,4 +26,4 @@ Flight systems and animation mechanisms remain experimental model adaptations, n
 
 This Pages site provides guest single-player. Accounts, multiplayer and chat require a separately deployed backend; the static site sends no account passwords to Pages and deploys no Node/Worker backend. Online scenery still requires internet and, where applicable, the user's own provider token.
 
-[Application and build source](source/skybound-engine-start.zip) · [FAR license](licenses/far-LICENSE.txt) · [FluidLab license and Required Notice](licenses/fluidlab-LICENSE.txt). This document does not relicense third-party components. Backend/development dependencies have outstanding advisories; no backend is part of this static release.
+[Application and build source](source/skybound-2026-12-25.zip) · [FAR license](licenses/far-LICENSE.txt) · [FluidLab license and Required Notice](licenses/fluidlab-LICENSE.txt). This document does not relicense third-party components. Backend/development dependencies have outstanding advisories; no backend is part of this static release.

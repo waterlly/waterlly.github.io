@@ -1,10 +1,14 @@
 {
-  "release": "2026-12-21",
-  "revision": "skybound-engine-start",
+  "release": "2026-12-25",
+  "revision": "skybound-exterior-flight",
   "site": "https://waterlly.github.io/",
   "profile": "github-pages",
   "systems": "21 experimental aircraft models; not full real-aircraft validation",
   "features": [
+    "visible exterior flight crews on all aircraft",
+    "F1 hide and restore controls without changing the camera",
+    "terrain-following runway lights and markings",
+    "dusk shadow and adaptive lighting fixes",
     "progressive engine start, independent rotation and spool sounds",
     "interactive ground start guide, responding cockpit switches and animated flight crew",
     "ocean reflection shading and surface waves",
@@ -53,8 +57,8 @@
   ],
   "accountsEnabled": false,
   "multiplayerEnabled": false,
-  "sourceArchive": "source/skybound-engine-start.zip",
-  "sourceSha256": "f57ccc3e3d87f5a683e63332af5e948874e5dd3b2caa5e67fca206f29d7b99ae",
+  "sourceArchive": "source/skybound-2026-12-25.zip",
+  "sourceSha256": "7e9ded6019fa5b2562ddaf8e7d72598d99f56756f454ba72379df0fce98ed332",
   "airportFacilities": {
     "scope": "global tagged OSM terminal geometry, terminal nodes and jet-bridge ways",
     "completeExtracts": {
